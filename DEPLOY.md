@@ -1,0 +1,3 @@
+# WD AI 工作台 V1.0
+通用静态 PWA，使用 Google Identity Services OAuth token client 和 Sheets API 只读授权。仓库不包含任何实际业务数据、台账 ID、密钥或令牌。用户在设置页填写自己的 OAuth 客户端 ID 和表格链接。启用 Google Sheets API，配置 OAuth 同意屏幕（测试模式需添加自己的账号为测试用户），创建 Web application OAuth client，Authorized JavaScript origins 加入 https://sh-medvision.github.io （不要带路径）。不需要客户端密钥。GitHub Pages 选择 main / root。
+授权数据在内存中，退出清空；Service Worker 只缓存静态外壳，不缓存 API 数据。浏览器关闭后重新登录。页面每60秒刷新，但源数据取决于实际任务写入频率。尚未提供其他 AI 任务调度或审批写入。请测试授权成功、无权限、过期、网络失败、退出清理及 iPhone 添加主屏幕。
